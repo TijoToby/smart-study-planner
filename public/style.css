@@ -1,0 +1,39 @@
+body{
+background:#eef2f7;
+}
+
+.container{
+margin-top:30px;
+}
+
+.card{
+border-radius:10px;
+}
+
+.btn{
+transition:0.3s;
+}
+
+.btn:hover{
+transform:translateY(-2px);
+}
+
+.dark{
+background:#121212;
+color:white;
+}
+
+.dark .card{
+background:#1e1e1e;
+color:white;
+}
+
+.dark input,
+.dark select{
+background:#2b2b2b;
+color:white;
+}
+
+.dark table{
+color:white;
+}
